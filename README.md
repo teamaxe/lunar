@@ -209,3 +209,7 @@ Thank you to the entire NASA Space Apps GO Team (funded by NASA's Science Missio
 
 ### Axe ([@axeon3](https://github.com/axeon3))
 > *“Special thanks to my friends I did not know I had. For those that we have and for those that we have lost—this is for you. Thanks.” — **Axe***
+
+### Priyajit
+([@priyajit](https://github.com/priyajitpaul275)) 
+>*"Working as a teammate on Team Axe for the 2026 NASA Space Apps Challenge was a great experience. Helping coordinate our workflow and build the 3D Lunar South Pole Mission Browser using Python, Flask, and Three.js taught me a lot about solving tough problems under a tight deadline. Huge thanks to my teammates, and the organizers!" - **Priyajit***
