@@ -178,7 +178,7 @@ Thank you to the entire NASA Space Apps GO Team (funded by NASA's Science Missio
 ### Team Roster & GitHub Masked (`noreply`) Emails
 | Handle | GitHub Profile | GitHub Masked Email / Template |
 | :--- | :--- | :--- |
-| **@axeon3** | [github.com/axeon3](https://github.com/axeon3) | `320052373+axeon3@users.noreply.github.com` |
+| **@axeon3** | [github.com/axeon3](https://github.com/axeon3) | axeonetwothree@gmail.com |
 | **@gsrini3** | [github.com/gsrini3](https://github.com/gsrini3) | `<id>+gsrini3@users.noreply.github.com` |
 | **@priyajitpaul275** | [github.com/priyajitpaul275](https://github.com/priyajitpaul275) | `<id>+priyajitpaul275@users.noreply.github.com` |
 | **@mariamtahir** | [github.com/mariamtahir](https://github.com/mariamtahir) | `<id>+mariamtahir@users.noreply.github.com` |
